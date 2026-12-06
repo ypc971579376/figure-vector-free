@@ -1,0 +1,28 @@
+# ── 虚拟环境与模型权重（体积大，不入库）──
+.venv/
+.models/
+.cache/
+
+# ── 运行产物 ──
+out/
+**/fig2ppt-output/
+*_cleaned.png
+*_compare.png
+*_review.csv
+*_text-manifest.json
+*.svg
+*.pptx
+batch-report.*
+
+# ── 诊断/对比中间件 ──
+cmp-*/
+inpaint-compare.png
+inpaint-zoom.png
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# ── 个人内容：课件截图与重绘产物（不入公开仓库）──
+ppt-extract/
+ppt-rebuild/
